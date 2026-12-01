@@ -1,0 +1,1 @@
+import matplotlib.pyplot as plt temps = [1, 2, 3, 4, 5, 6, 9, 13] conc = [3.5, 5.8, 9.1, 11.8, 17.5, 21.3, 23.2, 25.8] plt.plot(temps, conc, "o", color = "green") plt.xlabel("Temps (h)") plt.ylabel("Concentration (mg/l)") plt.show()
