@@ -1,4 +1,4 @@
-const canconstruct = (target,wordbank,memo)=>{
+const canconstruct = (target,wordbank,memo={})=>{
     if(target in memo) return memo[target];
     if(target === '') return true;
     for(let word of wordbank){
